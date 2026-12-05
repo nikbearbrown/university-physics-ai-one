@@ -1,0 +1,3 @@
+# Offline modeling check
+
+Run `python3 lab/check_models.py` from the repository root with Python 3.9+. It independently integrates the cart equations with classical RK4, locates the first gate crossing by bracketing and interpolating, then compares with analytic speed and time. Replaying with two step sizes demonstrates sensitivity to integration/sampling, not experimental error. The force law is evaluated by smooth extension during the final bracketing step only; no physical conclusions after arrival are made. The string calculation checks frequencies and representative node factors using stipulated constants.
